@@ -1,0 +1,3 @@
+#!/bin/bash
+mkdir -p target
+lualatex -interaction=nonstopmode --output-directory=target latex/main.tex

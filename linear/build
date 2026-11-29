@@ -1,3 +1,4 @@
 #!/bin/bash
-mkdir -p target
-lualatex -interaction=nonstopmode --output-directory=target latex/main.tex
+cd /home/ixoroturg/math/linear/latex
+mkdir -p ../target
+lualatex -interaction=nonstopmode --output-directory=../target main.tex
